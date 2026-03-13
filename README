@@ -1,0 +1,107 @@
+# Institute of Digital Risk – Landing Page
+
+This project is a responsive landing page created as part of a web development assignment. The webpage presents information about the **Institute of Digital Risk (IDR)** including its mission, services, community initiatives, and a contact form for users to register their interest.
+
+The design focuses on a clean layout, modern typography, and simple navigation to provide a professional and user-friendly experience.
+
+---
+
+## Features
+
+- Responsive landing page layout
+- Sticky navigation bar
+- Smooth scrolling navigation links
+- Hero section with call-to-action button
+- About section explaining IDR
+- Services section using card-based layout
+- Community information section
+- Contact form for registering interest
+- Clean and minimal UI design
+
+---
+
+## Technologies Used
+
+The project was built using the following technologies:
+
+- **HTML5** – page structure and semantic layout  
+- **CSS3** – styling, layout, and responsiveness  
+- **JavaScript** – basic interactivity  
+- **Google Fonts (Inter)** – modern typography  
+
+---
+
+## Project Structure
+
+```
+IDR_Assignment
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── images
+│   ├── logo-full.png
+│   └── logo-icon.png
+│
+└── logo_explanation.txt
+```
+
+---
+
+## How to Run the Project
+
+1. Download or extract the project folder.
+2. Open the folder in any code editor such as **VS Code**.
+3. Open the file **index.html** in your browser.
+
+The website will run directly since it is a **static webpage** and does not require any server setup.
+
+---
+
+## Website Sections
+
+### Navigation Bar
+Provides quick links to the major sections of the page including:
+- About
+- Services
+- Community
+- Contact
+
+### Hero Section
+Introduces the Institute of Digital Risk with a brief description and a call-to-action button encouraging users to explore programs.
+
+### About Section
+Describes the mission of the Institute of Digital Risk and its collaboration between academia and industry.
+
+### Our Model (Services)
+Highlights three key areas of the institute:
+- **Academy** – training programs and bootcamps
+- **Innovation & Incubation** – research and risk model development
+- **Advisory Services** – implementation of industry frameworks
+
+### Community
+Explains how IDR supports students and professionals building expertise in digital and cyber risk.
+
+### Register Interest
+A simple contact form allowing users to submit their name, email, and message.
+
+---
+
+## Logo Concept
+
+The IDR logo uses a geometric cube shape to represent **structure, resilience, and layered digital risk**. Each visible face of the cube symbolizes domains such as **cyber risk, governance, and innovation**.
+
+The **orange color** represents forward-thinking and technological progress, while the **black face** represents stability and strength. The minimal design ensures the logo remains recognizable across different sizes including headers and icons.
+
+---
+
+## Author
+
+Created by **Dheeksha Sokalla**
+
+---
+
+## Notes
+
+This project was developed for educational and assignment purposes to demonstrate basic web development skills including HTML structure, CSS styling, and simple JavaScript functionality.

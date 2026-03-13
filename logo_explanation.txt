@@ -1,0 +1,8 @@
+IDR Logo Explanation-
+
+The IDR logo uses a geometric cube shape to represent structure,
+resilience, and layered digital risk.
+Each face of the cube symbolizes key domains such as cyber risk, technology governance and innovation.
+The orange color represents forward thinking and innovation, while black provides contrast and strength. 
+The minimalist design ensures the logo remains clear and recognizable across different sizes,
+including mobile headers and favicons.
